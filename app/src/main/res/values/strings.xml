@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AuthApp</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="no_account">No account? Sign Up</string>
+    <string name="back_to_login">Back to Login</string>
+</resources>
